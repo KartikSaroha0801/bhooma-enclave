@@ -130,6 +130,7 @@
     if (y < lastY - 2) header.classList.remove("nav-hidden");
 
     progress.style.setProperty("--p", max > 0 ? (y / max).toFixed(4) : 0);
+    if (y < vh * 0.5) $$(".nav__links a.is-active").forEach((a) => a.classList.remove("is-active")); // back on the hero
     body.classList.toggle("show-bar", y > vh * 0.55 && !barBlocked);
     body.classList.toggle("show-top", y > vh * 1.4);
 
