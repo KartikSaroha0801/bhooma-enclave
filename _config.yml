@@ -1,0 +1,5 @@
+# GitHub Pages build settings: publish the site files only
+exclude:
+  - README.md
+  - _setup
+  - .gitignore
